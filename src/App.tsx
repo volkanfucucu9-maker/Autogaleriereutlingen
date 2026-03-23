@@ -12,6 +12,7 @@ import { Footer } from './components/Footer';
 import { CompanyLandingPage } from './components/CompanyLandingPage';
 import { PrivacyPolicy } from './components/PrivacyPolicy';
 import { useState, useEffect } from 'react';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 
 export default function App() {
   const [currentPage, setCurrentPage] = useState<'home' | 'vehicles' | 'booking' | 'vehicleDetail' | 'company' | 'privacy'>('home');
@@ -175,6 +176,7 @@ export default function App() {
         setCurrentPage(page);
         window.scrollTo({ top: 0, behavior: 'smooth' });
       }} />}
+      <SpeedInsights />
     </div>
   );
 }
